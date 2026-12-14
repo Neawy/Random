@@ -6,7 +6,7 @@ int main(){
         printf("\n No %.0lf : ", t);
         if(scanf("%lf", &x) != 1){
             printf("a Number mf \n ");
-            return 0;
+            return 1;
         }
         else if(x < 0){
             x = 0;
